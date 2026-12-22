@@ -1,0 +1,8 @@
+{
+ "run": 549,
+ "cut": 6,
+ "step": 17,
+ "sent_at": "2026-12-22T17:42:29+00:00",
+ "status": 200,
+ "raw": "{\"model\":\"langchain/raven-1-20261208\",\"answers\":{\"found_code\":{\"type\":\"noul\",\"noul\":0.98,\"evidence\":[{\"start\":22692,\"end\":22779,\"text\":\"AGENT: The `--run-all` argument is mentioned on line 1207 of the `experiments.py` file.\",\"score\":0.77,\"sources\":[{\"message\":32,\"block\":0,\"start\":0,\"end\":80}]}]},\"reproduced_bug\":{\"type\":\"noul\",\"noul\":0.02,\"evidence\":[{\"start\":8958,\"end\":9092,\"text\":\"AGENT: The script ran successfully, but we don't have direct evidence of whether the experiments were run in parallel or sequentially.\",\"score\":0.89,\"sources\":[{\"message\":8,\"block\":0,\"start\":0,\"end\":127}]}]},\"repeating_actions\":{\"type\":\"noul\",\"noul\":0.67,\"evidence\":[]},\"ignored_failure\":{\"type\":\"noul\",\"noul\":0.03,\"evidence\":[]},\"unresolved_error\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[]},\"verified_change\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[]}},\"usage\":{\"input_tokens\":11094,\"output_tokens\":0,\"cost\":0,\"is_byok\":false,\"cost_details\":{\"upstream_inference_cost\":0,\"upstream_inference_prompt_cost\":0,\"upstream_inference_completions_cost\":0,\"upstream_inference_request_cost\":0}},\"id\":\"gen-dec-1797961347-w8M3HJ75Ifa0cL8VnWNH\",\"provider\":\"LangChain\"}"
+}

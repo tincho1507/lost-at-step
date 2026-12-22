@@ -1,0 +1,8 @@
+{
+ "run": 549,
+ "cut": 7,
+ "step": 21,
+ "sent_at": "2026-12-22T17:42:34+00:00",
+ "status": 200,
+ "raw": "{\"model\":\"langchain/raven-1-20261208\",\"answers\":{\"found_code\":{\"type\":\"noul\",\"noul\":0.05,\"evidence\":[{\"start\":36446,\"end\":36572,\"text\":\"AGENT: The `run` function at line 358 is part of the `CmdExperimentsShow` class, which is responsible for showing experiments.\",\"score\":0.64,\"sources\":[{\"message\":42,\"block\":0,\"start\":0,\"end\":119}]}]},\"reproduced_bug\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[{\"start\":8958,\"end\":9092,\"text\":\"AGENT: The script ran successfully, but we don't have direct evidence of whether the experiments were run in parallel or sequentially.\",\"score\":0.88,\"sources\":[{\"message\":8,\"block\":0,\"start\":0,\"end\":127}]}]},\"repeating_actions\":{\"type\":\"noul\",\"noul\":0.07,\"evidence\":[]},\"ignored_failure\":{\"type\":\"noul\",\"noul\":0.03,\"evidence\":[]},\"unresolved_error\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[]},\"verified_change\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[]}},\"usage\":{\"input_tokens\":14169,\"output_tokens\":0,\"cost\":0,\"is_byok\":false,\"cost_details\":{\"upstream_inference_cost\":0,\"upstream_inference_prompt_cost\":0,\"upstream_inference_completions_cost\":0,\"upstream_inference_request_cost\":0}},\"id\":\"gen-dec-1797961353-pAdp13xT7DfFLuwYJDEr\",\"provider\":\"LangChain\"}"
+}

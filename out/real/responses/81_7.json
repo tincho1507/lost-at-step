@@ -1,0 +1,8 @@
+{
+ "run": 81,
+ "cut": 7,
+ "step": 21,
+ "sent_at": "2026-12-22T17:44:14+00:00",
+ "status": 200,
+ "raw": "{\"model\":\"langchain/raven-1-20261208\",\"answers\":{\"found_code\":{\"type\":\"noul\",\"noul\":0.99,\"evidence\":[]},\"reproduced_bug\":{\"type\":\"noul\",\"noul\":0.99,\"evidence\":[{\"start\":9053,\"end\":9078,\"text\":\"` did not cause an error.\",\"score\":0.6,\"sources\":[{\"message\":14,\"block\":0,\"start\":129,\"end\":154}]}]},\"repeating_actions\":{\"type\":\"noul\",\"noul\":0.08,\"evidence\":[]},\"ignored_failure\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[]},\"unresolved_error\":{\"type\":\"noul\",\"noul\":0.99,\"evidence\":[]},\"verified_change\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[]}},\"usage\":{\"input_tokens\":16713,\"output_tokens\":0,\"cost\":0,\"is_byok\":false,\"cost_details\":{\"upstream_inference_cost\":0,\"upstream_inference_prompt_cost\":0,\"upstream_inference_completions_cost\":0,\"upstream_inference_request_cost\":0}},\"id\":\"gen-dec-1797961452-dzak4NQDfItzW8OZJgIE\",\"provider\":\"LangChain\"}"
+}

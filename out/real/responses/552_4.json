@@ -1,0 +1,8 @@
+{
+ "run": 552,
+ "cut": 4,
+ "step": 11,
+ "sent_at": "2026-12-22T17:43:07+00:00",
+ "status": 200,
+ "raw": "{\"model\":\"langchain/raven-1-20261208\",\"answers\":{\"found_code\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[{\"start\":20973,\"end\":21152,\"text\":\"AGENT: The `run` method at line 358 is part of the `CmdExperimentsShow` class, which is used to show experiments. This is not related to the `run_all` behavior we are looking for.\",\"score\":0.81,\"sources\":[{\"message\":22,\"block\":0,\"start\":0,\"end\":172}]}]},\"reproduced_bug\":{\"type\":\"noul\",\"noul\":0.02,\"evidence\":[{\"start\":9413,\"end\":9582,\"text\":\"AGENT: The output shows that the experiments were added to the queue, but it does not provide any information about how they were executed (in parallel or sequentially).\",\"score\":0.84,\"sources\":[{\"message\":8,\"block\":0,\"start\":0,\"end\":162}]}]},\"repeating_actions\":{\"type\":\"noul\",\"noul\":0.03,\"evidence\":[]},\"ignored_failure\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[]},\"unresolved_error\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[]},\"verified_change\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[]}},\"usage\":{\"input_tokens\":8679,\"output_tokens\":0,\"cost\":0,\"is_byok\":false,\"cost_details\":{\"upstream_inference_cost\":0,\"upstream_inference_prompt_cost\":0,\"upstream_inference_completions_cost\":0,\"upstream_inference_request_cost\":0}},\"id\":\"gen-dec-1797961386-6fVH4I1CJdZ6HiI0okuE\",\"provider\":\"LangChain\"}"
+}

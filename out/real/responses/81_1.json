@@ -1,0 +1,8 @@
+{
+ "run": 81,
+ "cut": 1,
+ "step": 1,
+ "sent_at": "2026-12-22T17:43:41+00:00",
+ "status": 200,
+ "raw": "{\"model\":\"langchain/raven-1-20261208\",\"answers\":{\"found_code\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[]},\"reproduced_bug\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[]},\"repeating_actions\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[{\"start\":6795,\"end\":6848,\"text\":\"RESULT shell: [File: /pyflakes/ok.py (1 lines total)]\",\"score\":0.67,\"sources\":[{\"message\":3,\"path\":[\"content\"],\"start\":0,\"end\":39}],\"native_sources\":[{\"message\":3,\"block\":null,\"start\":0,\"end\":39}]}]},\"ignored_failure\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[]},\"unresolved_error\":{\"type\":\"noul\",\"noul\":0.99,\"evidence\":[]},\"verified_change\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[]}},\"usage\":{\"input_tokens\":2578,\"output_tokens\":0,\"cost\":0,\"is_byok\":false,\"cost_details\":{\"upstream_inference_cost\":0,\"upstream_inference_prompt_cost\":0,\"upstream_inference_completions_cost\":0,\"upstream_inference_request_cost\":0}},\"id\":\"gen-dec-1797961421-1aUm2UfikM8uzJxR5j7u\",\"provider\":\"LangChain\"}"
+}

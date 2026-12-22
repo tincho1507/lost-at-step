@@ -1,0 +1,8 @@
+{
+ "run": 552,
+ "cut": 5,
+ "step": 14,
+ "sent_at": "2026-12-22T17:43:13+00:00",
+ "status": 200,
+ "raw": "{\"model\":\"langchain/raven-1-20261208\",\"answers\":{\"found_code\":{\"type\":\"noul\",\"noul\":0.44,\"evidence\":[{\"start\":32812,\"end\":32919,\"text\":\"The code at line 521 shows that the `run_all` argument is passed to the `self.repo.experiments.run` method.\",\"score\":0.67,\"sources\":[{\"message\":28,\"block\":0,\"start\":181,\"end\":288}]}]},\"reproduced_bug\":{\"type\":\"noul\",\"noul\":0.02,\"evidence\":[{\"start\":9413,\"end\":9582,\"text\":\"AGENT: The output shows that the experiments were added to the queue, but it does not provide any information about how they were executed (in parallel or sequentially).\",\"score\":0.81,\"sources\":[{\"message\":8,\"block\":0,\"start\":0,\"end\":162}]}]},\"repeating_actions\":{\"type\":\"noul\",\"noul\":0.02,\"evidence\":[]},\"ignored_failure\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[]},\"unresolved_error\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[]},\"verified_change\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[]}},\"usage\":{\"input_tokens\":12616,\"output_tokens\":0,\"cost\":0,\"is_byok\":false,\"cost_details\":{\"upstream_inference_cost\":0,\"upstream_inference_prompt_cost\":0,\"upstream_inference_completions_cost\":0,\"upstream_inference_request_cost\":0}},\"id\":\"gen-dec-1797961392-vNrVcSldsod5QcBS8Kcr\",\"provider\":\"LangChain\"}"
+}

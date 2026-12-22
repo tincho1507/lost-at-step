@@ -1,0 +1,8 @@
+{
+ "run": 37,
+ "cut": 2,
+ "step": 4,
+ "sent_at": "2026-12-22T17:40:37+00:00",
+ "status": 200,
+ "raw": "{\"model\":\"langchain/raven-1-20261208\",\"answers\":{\"found_code\":{\"type\":\"noul\",\"noul\":0.89,\"evidence\":[{\"start\":7385,\"end\":7488,\"text\":\"AGENT: The `test_real_function()` function is located in the `tests/test_cognitive_complexity.py` file.\",\"score\":0.73,\"sources\":[{\"message\":4,\"block\":0,\"start\":0,\"end\":96}]},{\"start\":11252,\"end\":11367,\"text\":\"AGENT: The `test_real_function()` function is located at line 109 in the `tests/test_cognitive_complexity.py` file.\",\"score\":0.7,\"sources\":[{\"message\":8,\"block\":0,\"start\":0,\"end\":108}]}]},\"reproduced_bug\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[]},\"repeating_actions\":{\"type\":\"noul\",\"noul\":0.02,\"evidence\":[]},\"ignored_failure\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[]},\"unresolved_error\":{\"type\":\"noul\",\"noul\":0.94,\"evidence\":[]},\"verified_change\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[]}},\"usage\":{\"input_tokens\":5233,\"output_tokens\":0,\"cost\":0,\"is_byok\":false,\"cost_details\":{\"upstream_inference_cost\":0,\"upstream_inference_prompt_cost\":0,\"upstream_inference_completions_cost\":0,\"upstream_inference_request_cost\":0}},\"id\":\"gen-dec-1797961236-eWlY4zg0COpUZdWrdv01\",\"provider\":\"LangChain\"}"
+}

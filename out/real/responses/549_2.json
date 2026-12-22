@@ -1,0 +1,8 @@
+{
+ "run": 549,
+ "cut": 2,
+ "step": 4,
+ "sent_at": "2026-12-22T17:42:08+00:00",
+ "status": 200,
+ "raw": "{\"model\":\"langchain/raven-1-20261208\",\"answers\":{\"found_code\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[]},\"reproduced_bug\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[{\"start\":8951,\"end\":9085,\"text\":\"AGENT: The script ran successfully, but we don't have direct evidence of whether the experiments were run in parallel or sequentially.\",\"score\":0.95,\"sources\":[{\"message\":8,\"block\":0,\"start\":0,\"end\":127}]}]},\"repeating_actions\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[]},\"ignored_failure\":{\"type\":\"noul\",\"noul\":0.55,\"evidence\":[]},\"unresolved_error\":{\"type\":\"noul\",\"noul\":0.61,\"evidence\":[]},\"verified_change\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[]}},\"usage\":{\"input_tokens\":3506,\"output_tokens\":0,\"cost\":0,\"is_byok\":false,\"cost_details\":{\"upstream_inference_cost\":0,\"upstream_inference_prompt_cost\":0,\"upstream_inference_completions_cost\":0,\"upstream_inference_request_cost\":0}},\"id\":\"gen-dec-1797961328-8gK9fz8vIONmrmKsqWtC\",\"provider\":\"LangChain\"}"
+}

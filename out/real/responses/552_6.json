@@ -1,0 +1,8 @@
+{
+ "run": 552,
+ "cut": 6,
+ "step": 17,
+ "sent_at": "2026-12-22T17:43:19+00:00",
+ "status": 200,
+ "raw": "{\"model\":\"langchain/raven-1-20261208\",\"answers\":{\"found_code\":{\"type\":\"noul\",\"noul\":0.99,\"evidence\":[{\"start\":36827,\"end\":37028,\"text\":\"AGENT: The `run` method in the `dvc/repo/experiments/run.py` file is the one we were looking for. It shows that if `run_all` is `True`, it calls the `reproduce_queued` method with the `jobs` parameter.\",\"score\":0.94,\"sources\":[{\"message\":32,\"block\":0,\"start\":0,\"end\":194}]}]},\"reproduced_bug\":{\"type\":\"noul\",\"noul\":0.02,\"evidence\":[{\"start\":9413,\"end\":9582,\"text\":\"AGENT: The output shows that the experiments were added to the queue, but it does not provide any information about how they were executed (in parallel or sequentially).\",\"score\":0.76,\"sources\":[{\"message\":8,\"block\":0,\"start\":0,\"end\":162}]}]},\"repeating_actions\":{\"type\":\"noul\",\"noul\":0.22,\"evidence\":[]},\"ignored_failure\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[]},\"unresolved_error\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[]},\"verified_change\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[]}},\"usage\":{\"input_tokens\":13999,\"output_tokens\":0,\"cost\":0,\"is_byok\":false,\"cost_details\":{\"upstream_inference_cost\":0,\"upstream_inference_prompt_cost\":0,\"upstream_inference_completions_cost\":0,\"upstream_inference_request_cost\":0}},\"id\":\"gen-dec-1797961397-orjw21Ncsz3gq2gvh9y1\",\"provider\":\"LangChain\"}"
+}

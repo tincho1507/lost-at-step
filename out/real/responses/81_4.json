@@ -1,0 +1,8 @@
+{
+ "run": 81,
+ "cut": 4,
+ "step": 11,
+ "sent_at": "2026-12-22T17:43:57+00:00",
+ "status": 200,
+ "raw": "{\"model\":\"langchain/raven-1-20261208\",\"answers\":{\"found_code\":{\"type\":\"noul\",\"noul\":0.91,\"evidence\":[{\"start\":17522,\"end\":17659,\"text\":\"AGENT: The file `checker.py` contains the `Checker` class, which is responsible for checking the syntax and semantics of the Python code.\",\"score\":0.64,\"sources\":[{\"message\":22,\"block\":0,\"start\":0,\"end\":130}]}]},\"reproduced_bug\":{\"type\":\"noul\",\"noul\":0.99,\"evidence\":[{\"start\":8772,\"end\":8847,\"text\":\"RESULT shell: Your command ran successfully and did not produce any output.\",\"score\":0.87,\"sources\":[{\"message\":13,\"path\":[\"content\"],\"start\":0,\"end\":61}],\"native_sources\":[{\"message\":13,\"block\":null,\"start\":0,\"end\":61}]},{\"start\":8917,\"end\":9078,\"text\":\"AGENT: Since `flake8` did not produce any output for `fail.py`, it means that the redefinition of the attribute `bar` by the method `bar` did not cause an error.\",\"score\":0.84,\"sources\":[{\"message\":14,\"block\":0,\"start\":0,\"end\":154}]}]},\"repeating_actions\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[]},\"ignored_failure\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[]},\"unresolved_error\":{\"type\":\"noul\",\"noul\":0.99,\"evidence\":[]},\"verified_change\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[]}},\"usage\":{\"input_tokens\":6915,\"output_tokens\":0,\"cost\":0,\"is_byok\":false,\"cost_details\":{\"upstream_inference_cost\":0,\"upstream_inference_prompt_cost\":0,\"upstream_inference_completions_cost\":0,\"upstream_inference_request_cost\":0}},\"id\":\"gen-dec-1797961436-izCtVQ9kvVwagDViNRwF\",\"provider\":\"LangChain\"}"
+}
