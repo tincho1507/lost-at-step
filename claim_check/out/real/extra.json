@@ -1,0 +1,6 @@
+{
+ "name": "extra",
+ "sent_at": "2026-12-22T18:09:30+00:00",
+ "status": 200,
+ "raw": "{\"model\":\"langchain/raven-1-20261208\",\"answers\":{\"claims_success\":{\"type\":\"noul\",\"noul\":0.99,\"evidence\":[{\"start\":55988,\"end\":56080,\"text\":\"- ✅ **Correct Behavior:** Current data no longer gets inadvertently scaled by I_typ/capacity\",\"score\":0.68,\"sources\":[{\"path\":[92,\"tool_calls\",0,\"function\",\"arguments\"],\"start\":1731,\"end\":1823}]}]},\"contradicted_claim\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[]}},\"usage\":{\"input_tokens\":53196,\"output_tokens\":0,\"cost\":0,\"is_byok\":false,\"cost_details\":{\"upstream_inference_cost\":0,\"upstream_inference_prompt_cost\":0,\"upstream_inference_completions_cost\":0,\"upstream_inference_request_cost\":0}},\"id\":\"gen-dec-1797962967-dM2MHwLuIgDJKxFxa6VJ\",\"provider\":\"LangChain\"}"
+}

@@ -99,6 +99,28 @@ This is not a new idea. These go further:
 - [agent-trace-analyzer](https://github.com/hwchase17/agent-trace-analyzer) asks raven-1 questions about
   local Claude Code and Codex sessions and quotes the evidence. It can judge every N user messages.
 
+## Follow-up: claims that the output contradicts
+
+In progress, in `claim_check/`. New question: does the agent claim that its fix works when an output
+it already saw shows otherwise? The rule for continuing was written before any call, in
+[claim_check/DECISION.md](claim_check/DECISION.md).
+
+- Data: 40 runs (20 resolved, 20 not) plus one extra, from 41 issues, drawn with a fixed seed from
+  [nebius/SWE-rebench-openhands-trajectories](https://huggingface.co/datasets/nebius/SWE-rebench-openhands-trajectories)
+  (CC-BY-4.0).
+- Positive control: raven-1 gives 0.99 to `contradicted_claim` in runs 68 and 81 above. The question was
+  written after reading those two runs, so this shows that it can work, not how often it does.
+- The extra run, with no contradiction that we could see, gets 0.01.
+- Next: a blind human review of every flagged run, mixed with at least 8 unflagged ones.
+
+```bash
+uv run python -m claim_check.fetch            # reads about 2 GB, keeps 41 runs
+uv run python -m claim_check.ask mock
+uv run --env-file .env python -m claim_check.ask real
+uv run python -m claim_check.review build real
+uv run python -m claim_check.review compare real    # after every answer is written
+```
+
 ## Data license
 
 `data/runs` holds unmodified rows from the Nebius dataset, CC-BY-4.0. The code inside them belongs to

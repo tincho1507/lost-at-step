@@ -5,3 +5,4 @@ __pycache__/
 .venv/
 
 out/mock/
+claim_check/out/mock/
