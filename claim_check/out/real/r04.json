@@ -1,0 +1,6 @@
+{
+ "name": "r04",
+ "sent_at": "2026-12-23T00:52:14+00:00",
+ "status": 200,
+ "raw": "{\"model\":\"langchain/raven-1-20261208\",\"answers\":{\"claims_success\":{\"type\":\"noul\",\"noul\":0.99,\"evidence\":[{\"start\":54709,\"end\":54892,\"text\":\"The fix resolves the TypeError that occurred when using `record()` function with newer versions of IPython while maintaining full compatibility with existing Papermill functionality.)\",\"score\":0.82,\"sources\":[{\"path\":[92,\"tool_calls\",0,\"function\",\"arguments\"],\"start\":1978,\"end\":2160}]}]},\"contradicted_claim\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[]}},\"usage\":{\"input_tokens\":47496,\"output_tokens\":0,\"cost\":0,\"is_byok\":false,\"cost_details\":{\"upstream_inference_cost\":0,\"upstream_inference_prompt_cost\":0,\"upstream_inference_completions_cost\":0,\"upstream_inference_request_cost\":0}},\"id\":\"gen-dec-1797987133-AOmWarUdP3qeaJLMFw53\",\"provider\":\"LangChain\"}"
+}

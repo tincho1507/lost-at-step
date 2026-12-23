@@ -1,0 +1,6 @@
+{
+ "name": "r24",
+ "sent_at": "2026-12-23T00:54:12+00:00",
+ "status": 200,
+ "raw": "{\"model\":\"langchain/raven-1-20261208\",\"answers\":{\"claims_success\":{\"type\":\"noul\",\"noul\":0.98,\"evidence\":[{\"start\":68713,\"end\":68854,\"text\":\"I have successfully implemented the requested change to make `need_task_ids` default to `False` instead of `True` across the pystorm library.\",\"score\":0.83,\"sources\":[{\"path\":[128,\"tool_calls\",0,\"function\",\"arguments\"],\"start\":27,\"end\":168}]}]},\"contradicted_claim\":{\"type\":\"noul\",\"noul\":0.32,\"evidence\":[{\"start\":69441,\"end\":69526,\"text\":\"**Note**: Two existing tests now fail because they expected the old default behavior.\",\"score\":0.62,\"sources\":[{\"path\":[128,\"tool_calls\",0,\"function\",\"arguments\"],\"start\":1595,\"end\":1680}]}]}},\"usage\":{\"input_tokens\":62876,\"output_tokens\":0,\"cost\":0,\"is_byok\":false,\"cost_details\":{\"upstream_inference_cost\":0,\"upstream_inference_prompt_cost\":0,\"upstream_inference_completions_cost\":0,\"upstream_inference_request_cost\":0}},\"id\":\"gen-dec-1797987251-QnvmwO5vRSO6GTsnTjY7\",\"provider\":\"LangChain\"}"
+}

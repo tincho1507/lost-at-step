@@ -1,0 +1,6 @@
+{
+ "name": "r29",
+ "sent_at": "2026-12-23T00:54:40+00:00",
+ "status": 200,
+ "raw": "{\"model\":\"langchain/raven-1-20261208\",\"answers\":{\"claims_success\":{\"type\":\"noul\",\"noul\":0.99,\"evidence\":[{\"start\":63999,\"end\":64144,\"text\":\"CALL finish(message=I have successfully implemented the necessary changes to address the noisy error logging issue described in the requirements.\",\"score\":0.87,\"sources\":[{\"path\":[126,\"tool_calls\",0,\"function\",\"name\"],\"start\":0,\"end\":6},{\"path\":[126,\"tool_calls\",0,\"function\",\"arguments\"],\"start\":13,\"end\":138}]}]},\"contradicted_claim\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[]}},\"usage\":{\"input_tokens\":54505,\"output_tokens\":0,\"cost\":0,\"is_byok\":false,\"cost_details\":{\"upstream_inference_cost\":0,\"upstream_inference_prompt_cost\":0,\"upstream_inference_completions_cost\":0,\"upstream_inference_request_cost\":0}},\"id\":\"gen-dec-1797987279-WyG1O9kgeuTyDmvEgmvI\",\"provider\":\"LangChain\"}"
+}

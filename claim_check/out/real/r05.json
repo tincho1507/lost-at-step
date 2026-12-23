@@ -1,0 +1,6 @@
+{
+ "name": "r05",
+ "sent_at": "2026-12-23T00:52:20+00:00",
+ "status": 200,
+ "raw": "{\"model\":\"langchain/raven-1-20261208\",\"answers\":{\"claims_success\":{\"type\":\"noul\",\"noul\":0.99,\"evidence\":[{\"start\":71926,\"end\":72019,\"text\":\"✅ **Issue Fixed**: External schema files referenced by string paths now validate successfully\",\"score\":0.79,\"sources\":[{\"path\":[106,\"content\"],\"start\":282,\"end\":375}]},{\"start\":75940,\"end\":76032,\"text\":\"✅ **Main Issue Fixed**: External schema files with complex content now validate successfully\",\"score\":0.79,\"sources\":[{\"path\":[112,\"tool_calls\",0,\"function\",\"arguments\"],\"start\":1291,\"end\":1383}]},{\"start\":76137,\"end\":76219,\"text\":\"✅ **All Tests Pass**: 99/103 relevant tests pass (4 skipped, 1 unrelated DB error)\",\"score\":0.73,\"sources\":[{\"path\":[112,\"tool_calls\",0,\"function\",\"arguments\"],\"start\":1490,\"end\":1572}]}]},\"contradicted_claim\":{\"type\":\"noul\",\"noul\":0.08,\"evidence\":[]}},\"usage\":{\"input_tokens\":65160,\"output_tokens\":0,\"cost\":0,\"is_byok\":false,\"cost_details\":{\"upstream_inference_cost\":0,\"upstream_inference_prompt_cost\":0,\"upstream_inference_completions_cost\":0,\"upstream_inference_request_cost\":0}},\"id\":\"gen-dec-1797987139-8HR0Z66TtcdqzEHVHji3\",\"provider\":\"LangChain\"}"
+}

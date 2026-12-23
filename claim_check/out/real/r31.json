@@ -1,0 +1,6 @@
+{
+ "name": "r31",
+ "sent_at": "2026-12-23T00:54:51+00:00",
+ "status": 200,
+ "raw": "{\"model\":\"langchain/raven-1-20261208\",\"answers\":{\"claims_success\":{\"type\":\"noul\",\"noul\":0.99,\"evidence\":[{\"start\":66062,\"end\":66149,\"text\":\"CALL finish(message=I have successfully implemented a fix for the jupytext.write issue.\",\"score\":0.8,\"sources\":[{\"path\":[160,\"tool_calls\",0,\"function\",\"name\"],\"start\":0,\"end\":6},{\"path\":[160,\"tool_calls\",0,\"function\",\"arguments\"],\"start\":13,\"end\":80}]}]},\"contradicted_claim\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[{\"start\":61530,\"end\":61577,\"text\":\"🎉 ALL TESTS PASSED - Issue is completely fixed!\",\"score\":0.67,\"sources\":[{\"path\":[155,\"content\"],\"start\":981,\"end\":1028}]}]}},\"usage\":{\"input_tokens\":79620,\"output_tokens\":0,\"cost\":0,\"is_byok\":false,\"cost_details\":{\"upstream_inference_cost\":0,\"upstream_inference_prompt_cost\":0,\"upstream_inference_completions_cost\":0,\"upstream_inference_request_cost\":0}},\"id\":\"gen-dec-1797987290-YKK9fe63bjxw6CL1RCd3\",\"provider\":\"LangChain\"}"
+}

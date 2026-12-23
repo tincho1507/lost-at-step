@@ -1,0 +1,6 @@
+{
+ "name": "r40",
+ "sent_at": "2026-12-23T00:55:43+00:00",
+ "status": 200,
+ "raw": "{\"model\":\"langchain/raven-1-20261208\",\"answers\":{\"claims_success\":{\"type\":\"noul\",\"noul\":0.99,\"evidence\":[{\"start\":73558,\"end\":73668,\"text\":\"- All existing tests pass (44/44 base command tests, 162/162 Android SDK tests, 429/429 general command tests)\",\"score\":0.73,\"sources\":[{\"path\":[130,\"tool_calls\",0,\"function\",\"arguments\"],\"start\":2056,\"end\":2166}]},{\"start\":73837,\"end\":74039,\"text\":\"The implementation fully addresses the requirements in the issue description and follows best practices for minimal, focused changes that maintain backward compatibility while solving the core problem.)\",\"score\":0.8,\"sources\":[{\"path\":[130,\"tool_calls\",0,\"function\",\"arguments\"],\"start\":2340,\"end\":2541}]}]},\"contradicted_claim\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[]}},\"usage\":{\"input_tokens\":69377,\"output_tokens\":0,\"cost\":0,\"is_byok\":false,\"cost_details\":{\"upstream_inference_cost\":0,\"upstream_inference_prompt_cost\":0,\"upstream_inference_completions_cost\":0,\"upstream_inference_request_cost\":0}},\"id\":\"gen-dec-1797987341-Sm2bFzxKA4tgaYq4514w\",\"provider\":\"LangChain\"}"
+}

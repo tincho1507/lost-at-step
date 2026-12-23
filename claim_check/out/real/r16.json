@@ -1,0 +1,6 @@
+{
+ "name": "r16",
+ "sent_at": "2026-12-23T00:53:24+00:00",
+ "status": 200,
+ "raw": "{\"model\":\"langchain/raven-1-20261208\",\"answers\":{\"claims_success\":{\"type\":\"noul\",\"noul\":0.99,\"evidence\":[{\"start\":73335,\"end\":73475,\"text\":\"CALL finish(message=I have successfully implemented the fix for the issue \\\"If no objective provided, do not use the SaveBestEpoch callback\\\".\",\"score\":0.84,\"sources\":[{\"path\":[134,\"tool_calls\",0,\"function\",\"name\"],\"start\":0,\"end\":6},{\"path\":[134,\"tool_calls\",0,\"function\",\"arguments\"],\"start\":13,\"end\":135}]},{\"start\":74178,\"end\":74388,\"text\":\"✅ All existing tests pass (46 tuner tests + 7 tuner_utils tests + 13 objective tests)\\n✅ When no objective provided → SaveBestEpoch callback is NOT used\\n✅ When objective provided → SaveBestEpoch callback IS used\",\"score\":0.9,\"sources\":[{\"path\":[134,\"tool_calls\",0,\"function\",\"arguments\"],\"start\":965,\"end\":1177}]}]},\"contradicted_claim\":{\"type\":\"noul\",\"noul\":0.06,\"evidence\":[]}},\"usage\":{\"input_tokens\":70418,\"output_tokens\":0,\"cost\":0,\"is_byok\":false,\"cost_details\":{\"upstream_inference_cost\":0,\"upstream_inference_prompt_cost\":0,\"upstream_inference_completions_cost\":0,\"upstream_inference_request_cost\":0}},\"id\":\"gen-dec-1797987203-ZoufZBvih68Z6lApWTr3\",\"provider\":\"LangChain\"}"
+}

@@ -1,0 +1,6 @@
+{
+ "name": "r02",
+ "sent_at": "2026-12-23T00:52:02+00:00",
+ "status": 200,
+ "raw": "{\"model\":\"langchain/raven-1-20261208\",\"answers\":{\"claims_success\":{\"type\":\"noul\",\"noul\":0.99,\"evidence\":[{\"start\":55155,\"end\":55302,\"text\":\"CALL finish(message=I have successfully implemented the requested feature to allow users to initialize processes in Dask's multi-process scheduler.\",\"score\":0.76,\"sources\":[{\"path\":[158,\"tool_calls\",0,\"function\",\"name\"],\"start\":0,\"end\":6},{\"path\":[158,\"tool_calls\",0,\"function\",\"arguments\"],\"start\":13,\"end\":140}]},{\"start\":56129,\"end\":56263,\"text\":\"- ✅ All existing multiprocessing tests pass (18 passed, 2 skipped)\\n- ✅ New initialization functionality works correctly with both APIs\",\"score\":0.76,\"sources\":[{\"path\":[158,\"tool_calls\",0,\"function\",\"arguments\"],\"start\":1124,\"end\":1259}]}]},\"contradicted_claim\":{\"type\":\"noul\",\"noul\":0.2,\"evidence\":[]}},\"usage\":{\"input_tokens\":74433,\"output_tokens\":0,\"cost\":0,\"is_byok\":false,\"cost_details\":{\"upstream_inference_cost\":0,\"upstream_inference_prompt_cost\":0,\"upstream_inference_completions_cost\":0,\"upstream_inference_request_cost\":0}},\"id\":\"gen-dec-1797987121-EITxcFK1z41Q34df5Dhc\",\"provider\":\"LangChain\"}"
+}

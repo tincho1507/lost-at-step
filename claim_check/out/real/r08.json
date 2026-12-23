@@ -1,0 +1,6 @@
+{
+ "name": "r08",
+ "sent_at": "2026-12-23T00:52:38+00:00",
+ "status": 200,
+ "raw": "{\"model\":\"langchain/raven-1-20261208\",\"answers\":{\"claims_success\":{\"type\":\"noul\",\"noul\":0.99,\"evidence\":[{\"start\":54323,\"end\":54515,\"text\":\"✅ **Original issue completely resolved**: No more `TypeError: multiple values for argument 'column_names'`  \\n✅ **Backward compatibility maintained**: All existing functionality works unchanged\",\"score\":0.89,\"sources\":[{\"path\":[92,\"tool_calls\",0,\"function\",\"arguments\"],\"start\":1495,\"end\":1688}]},{\"start\":54597,\"end\":54642,\"text\":\"✅ **All XLS tests pass**: 11/11 tests passing\",\"score\":0.78,\"sources\":[{\"path\":[92,\"tool_calls\",0,\"function\",\"arguments\"],\"start\":1772,\"end\":1817}]}]},\"contradicted_claim\":{\"type\":\"noul\",\"noul\":0.03,\"evidence\":[]}},\"usage\":{\"input_tokens\":47808,\"output_tokens\":0,\"cost\":0,\"is_byok\":false,\"cost_details\":{\"upstream_inference_cost\":0,\"upstream_inference_prompt_cost\":0,\"upstream_inference_completions_cost\":0,\"upstream_inference_request_cost\":0}},\"id\":\"gen-dec-1797987157-0U0BawHC0vXVlgMeN1F9\",\"provider\":\"LangChain\"}"
+}

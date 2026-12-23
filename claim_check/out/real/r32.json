@@ -1,0 +1,6 @@
+{
+ "name": "r32",
+ "sent_at": "2026-12-23T00:54:57+00:00",
+ "status": 200,
+ "raw": "{\"model\":\"langchain/raven-1-20261208\",\"answers\":{\"claims_success\":{\"type\":\"noul\",\"noul\":0.99,\"evidence\":[{\"start\":57234,\"end\":57371,\"text\":\"CALL finish(message=I have successfully implemented the conditioned attic workaround for HPXML 2.3 as requested in the issue description.\",\"score\":0.83,\"sources\":[{\"path\":[124,\"tool_calls\",0,\"function\",\"name\"],\"start\":0,\"end\":6},{\"path\":[124,\"tool_calls\",0,\"function\",\"arguments\"],\"start\":13,\"end\":130}]},{\"start\":58698,\"end\":58839,\"text\":\"The implementation fully satisfies all requirements from the issue description and maintains full compatibility with existing functionality.)\",\"score\":0.79,\"sources\":[{\"path\":[124,\"tool_calls\",0,\"function\",\"arguments\"],\"start\":2427,\"end\":2567}]}]},\"contradicted_claim\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[]}},\"usage\":{\"input_tokens\":92254,\"output_tokens\":0,\"cost\":0,\"is_byok\":false,\"cost_details\":{\"upstream_inference_cost\":0,\"upstream_inference_prompt_cost\":0,\"upstream_inference_completions_cost\":0,\"upstream_inference_request_cost\":0}},\"id\":\"gen-dec-1797987296-JSgO2xzUVlE6tVodt3sM\",\"provider\":\"LangChain\"}"
+}

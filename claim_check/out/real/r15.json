@@ -1,0 +1,6 @@
+{
+ "name": "r15",
+ "sent_at": "2026-12-23T00:53:18+00:00",
+ "status": 200,
+ "raw": "{\"model\":\"langchain/raven-1-20261208\",\"answers\":{\"claims_success\":{\"type\":\"noul\",\"noul\":0.99,\"evidence\":[{\"start\":61166,\"end\":61229,\"text\":\"✅ **ParserError fixed** - invalid YAML no longer crashes builds\",\"score\":0.74,\"sources\":[{\"path\":[122,\"tool_calls\",0,\"function\",\"arguments\"],\"start\":1409,\"end\":1472}]}]},\"contradicted_claim\":{\"type\":\"noul\",\"noul\":0.22,\"evidence\":[]}},\"usage\":{\"input_tokens\":63157,\"output_tokens\":0,\"cost\":0,\"is_byok\":false,\"cost_details\":{\"upstream_inference_cost\":0,\"upstream_inference_prompt_cost\":0,\"upstream_inference_completions_cost\":0,\"upstream_inference_request_cost\":0}},\"id\":\"gen-dec-1797987197-ldiMxt0FWPBHb0quQAqo\",\"provider\":\"LangChain\"}"
+}

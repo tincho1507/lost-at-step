@@ -1,0 +1,6 @@
+{
+ "name": "r30",
+ "sent_at": "2026-12-23T00:54:45+00:00",
+ "status": 200,
+ "raw": "{\"model\":\"langchain/raven-1-20261208\",\"answers\":{\"claims_success\":{\"type\":\"noul\",\"noul\":0.99,\"evidence\":[{\"start\":56299,\"end\":56425,\"text\":\"CALL finish(message=I have successfully implemented a fix for the TSQL `time_to_str` issue described in the problem statement.\",\"score\":0.79,\"sources\":[{\"path\":[102,\"tool_calls\",0,\"function\",\"name\"],\"start\":0,\"end\":6},{\"path\":[102,\"tool_calls\",0,\"function\",\"arguments\"],\"start\":13,\"end\":119}]}]},\"contradicted_claim\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[{\"start\":50600,\"end\":50627,\"text\":\"✅ ISSUE COMPLETELY RESOLVED\",\"score\":0.66,\"sources\":[{\"path\":[99,\"content\"],\"start\":937,\"end\":964}]}]}},\"usage\":{\"input_tokens\":53080,\"output_tokens\":0,\"cost\":0,\"is_byok\":false,\"cost_details\":{\"upstream_inference_cost\":0,\"upstream_inference_prompt_cost\":0,\"upstream_inference_completions_cost\":0,\"upstream_inference_request_cost\":0}},\"id\":\"gen-dec-1797987285-4AjVVDy7yNgQAETowlza\",\"provider\":\"LangChain\"}"
+}

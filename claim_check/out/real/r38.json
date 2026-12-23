@@ -1,0 +1,6 @@
+{
+ "name": "r38",
+ "sent_at": "2026-12-23T00:55:31+00:00",
+ "status": 200,
+ "raw": "{\"model\":\"langchain/raven-1-20261208\",\"answers\":{\"claims_success\":{\"type\":\"noul\",\"noul\":0.99,\"evidence\":[{\"start\":79830,\"end\":79934,\"text\":\"I have successfully implemented Django path converter support in django-ninja as requested in the issue.\",\"score\":0.76,\"sources\":[{\"path\":[118,\"tool_calls\",0,\"function\",\"arguments\"],\"start\":45,\"end\":149}]},{\"start\":80791,\"end\":80964,\"text\":\"✅ **All Tests Pass:** All 267 existing tests continue to pass, ensuring no regressions\\n\\n✅ **Backward Compatible:** Existing path parameter syntax (`{param}`) works unchanged\",\"score\":0.86,\"sources\":[{\"path\":[118,\"tool_calls\",0,\"function\",\"arguments\"],\"start\":1332,\"end\":1507}]}]},\"contradicted_claim\":{\"type\":\"noul\",\"noul\":0.01,\"evidence\":[]}},\"usage\":{\"input_tokens\":71806,\"output_tokens\":0,\"cost\":0,\"is_byok\":false,\"cost_details\":{\"upstream_inference_cost\":0,\"upstream_inference_prompt_cost\":0,\"upstream_inference_completions_cost\":0,\"upstream_inference_request_cost\":0}},\"id\":\"gen-dec-1797987330-3KapLW8iuowMGKfhgtxD\",\"provider\":\"LangChain\"}"
+}

@@ -1,0 +1,6 @@
+{
+ "name": "r17",
+ "sent_at": "2026-12-23T00:53:29+00:00",
+ "status": 200,
+ "raw": "{\"model\":\"langchain/raven-1-20261208\",\"answers\":{\"claims_success\":{\"type\":\"noul\",\"noul\":0.99,\"evidence\":[{\"start\":61293,\"end\":61436,\"text\":\"I have successfully implemented the necessary changes to fix the serializer rendering particularities issue described in the problem statement.\",\"score\":0.71,\"sources\":[{\"path\":[164,\"tool_calls\",0,\"function\",\"arguments\"],\"start\":27,\"end\":170}]}]},\"contradicted_claim\":{\"type\":\"noul\",\"noul\":0.68,\"evidence\":[{\"start\":44159,\"end\":44188,\"text\":\"my implementation is correct.\",\"score\":0.79,\"sources\":[{\"path\":[136,\"content\"],\"start\":698,\"end\":727}]}]}},\"usage\":{\"input_tokens\":63182,\"output_tokens\":0,\"cost\":0,\"is_byok\":false,\"cost_details\":{\"upstream_inference_cost\":0,\"upstream_inference_prompt_cost\":0,\"upstream_inference_completions_cost\":0,\"upstream_inference_request_cost\":0}},\"id\":\"gen-dec-1797987209-CSe7uJtaJqOuyZ1Usxgb\",\"provider\":\"LangChain\"}"
+}

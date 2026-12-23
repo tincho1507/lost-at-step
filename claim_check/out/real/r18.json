@@ -1,0 +1,6 @@
+{
+ "name": "r18",
+ "sent_at": "2026-12-23T00:53:35+00:00",
+ "status": 200,
+ "raw": "{\"model\":\"langchain/raven-1-20261208\",\"answers\":{\"claims_success\":{\"type\":\"noul\",\"noul\":0.99,\"evidence\":[{\"start\":70526,\"end\":70577,\"text\":\"I have successfully implemented a fix for the issue\",\"score\":0.72,\"sources\":[{\"path\":[134,\"tool_calls\",0,\"function\",\"arguments\"],\"start\":27,\"end\":78}]},{\"start\":71656,\"end\":71761,\"text\":\"✅ **Fixed the original issue**: `Optional[\\\"int\\\"]` without `__future__` stays unchanged (no runtime error)\",\"score\":0.83,\"sources\":[{\"path\":[134,\"tool_calls\",0,\"function\",\"arguments\"],\"start\":1548,\"end\":1655}]}]},\"contradicted_claim\":{\"type\":\"noul\",\"noul\":0.02,\"evidence\":[]}},\"usage\":{\"input_tokens\":63731,\"output_tokens\":0,\"cost\":0,\"is_byok\":false,\"cost_details\":{\"upstream_inference_cost\":0,\"upstream_inference_prompt_cost\":0,\"upstream_inference_completions_cost\":0,\"upstream_inference_request_cost\":0}},\"id\":\"gen-dec-1797987214-6ZQXevkSN0TI6b08ZB5L\",\"provider\":\"LangChain\"}"
+}
